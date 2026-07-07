@@ -14,35 +14,6 @@ export interface BlocksRichText extends Struct.ComponentSchema {
   };
 }
 
-export interface FooterColumn extends Struct.ComponentSchema {
-  collectionName: 'components_footer_columns';
-  info: {
-    description: 'A titled column of links in the footer.';
-    displayName: 'Footer Column';
-    icon: 'layout';
-  };
-  attributes: {
-    links: Schema.Attribute.Component<'ui.link', true>;
-    title: Schema.Attribute.String;
-  };
-}
-
-export interface FooterSocialLink extends Struct.ComponentSchema {
-  collectionName: 'components_footer_social_links';
-  info: {
-    description: 'A social media link.';
-    displayName: 'Social Link';
-    icon: 'earth';
-  };
-  attributes: {
-    href: Schema.Attribute.String & Schema.Attribute.Required;
-    platform: Schema.Attribute.Enumeration<
-      ['x', 'linkedin', 'instagram', 'youtube', 'facebook', 'tiktok']
-    > &
-      Schema.Attribute.Required;
-  };
-}
-
 export interface HeaderNavItem extends Struct.ComponentSchema {
   collectionName: 'components_header_nav_items';
   info: {
@@ -86,6 +57,8 @@ export interface UiButton extends Struct.ComponentSchema {
     iconPosition: Schema.Attribute.Enumeration<['left', 'right']> &
       Schema.Attribute.DefaultTo<'right'>;
     label: Schema.Attribute.String & Schema.Attribute.Required;
+    roundness: Schema.Attribute.Enumeration<['default', 'round']> &
+      Schema.Attribute.DefaultTo<'default'>;
     size: Schema.Attribute.Enumeration<['sm', 'default', 'lg']> &
       Schema.Attribute.DefaultTo<'default'>;
     variant: Schema.Attribute.Enumeration<['primary', 'ghost']> &
@@ -177,8 +150,6 @@ declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
       'blocks.rich-text': BlocksRichText;
-      'footer.column': FooterColumn;
-      'footer.social-link': FooterSocialLink;
       'header.nav-item': HeaderNavItem;
       'shared.seo': SharedSeo;
       'ui.button': UiButton;
