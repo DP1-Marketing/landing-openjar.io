@@ -24,6 +24,11 @@
       "enum": ["sm", "default", "lg"],
       "default": "default"
     },
+    "roundness": {
+      "type": "enumeration",
+      "enum": ["default", "round"],
+      "default": "default"
+    },
     "iconName": {
       "type": "string",
       "description": "Lucide icon name, kebab-case (e.g. arrow-right)."

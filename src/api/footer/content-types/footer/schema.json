@@ -5,35 +5,20 @@
     "singularName": "footer",
     "pluralName": "footers",
     "displayName": "Footer",
-    "description": "Site-wide footer: logo, link columns, social & legal links."
+    "description": "Site-wide footer: tagline + a row of links."
   },
   "options": {
     "draftAndPublish": true
   },
   "pluginOptions": {},
   "attributes": {
-    "logo": {
-      "type": "component",
-      "repeatable": false,
-      "component": "ui.image"
+    "tagline": {
+      "type": "string"
     },
-    "columns": {
-      "type": "component",
-      "repeatable": true,
-      "component": "footer.column"
-    },
-    "socialLinks": {
-      "type": "component",
-      "repeatable": true,
-      "component": "footer.social-link"
-    },
-    "legalLinks": {
+    "links": {
       "type": "component",
       "repeatable": true,
       "component": "ui.link"
-    },
-    "copyright": {
-      "type": "text"
     }
   }
 }
