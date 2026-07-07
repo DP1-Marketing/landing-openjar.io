@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_ui_buttons",
+  "info": {
+    "displayName": "Button",
+    "icon": "cursor",
+    "description": "CTA button. Maps 1:1 to the frontend Button component."
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string"
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": ["primary", "ghost"],
+      "default": "primary"
+    },
+    "size": {
+      "type": "enumeration",
+      "enum": ["sm", "default", "lg"],
+      "default": "default"
+    },
+    "iconName": {
+      "type": "string",
+      "description": "Lucide icon name, kebab-case (e.g. arrow-right)."
+    },
+    "iconPosition": {
+      "type": "enumeration",
+      "enum": ["left", "right"],
+      "default": "right"
+    },
+    "external": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

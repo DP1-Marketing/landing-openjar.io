@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Page",
+    "description": "A CMS-driven page rendered from a dynamic zone of blocks."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo"
+    },
+    "showHeader": {
+      "type": "boolean",
+      "default": true
+    },
+    "showFooter": {
+      "type": "boolean",
+      "default": true
+    },
+    "showNewsletter": {
+      "type": "boolean",
+      "default": true
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": ["blocks.rich-text"]
+    }
+  }
+}

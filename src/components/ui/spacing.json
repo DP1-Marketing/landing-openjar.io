@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_ui_spacings",
+  "info": {
+    "displayName": "Spacing",
+    "icon": "apps",
+    "description": "Top & bottom section spacing (rem, responsive). Leave empty to use the block default."
+  },
+  "options": {},
+  "attributes": {
+    "top": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.responsive-space",
+      "default": {
+        "desktop": 5,
+        "tablet": 4,
+        "mobile": 3
+      }
+    },
+    "bottom": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.responsive-space",
+      "default": {
+        "desktop": 5,
+        "tablet": 4,
+        "mobile": 3
+      }
+    }
+  }
+}
