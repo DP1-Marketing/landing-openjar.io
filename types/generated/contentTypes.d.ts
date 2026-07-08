@@ -545,7 +545,21 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
-    blocks: Schema.Attribute.DynamicZone<['blocks.rich-text']>;
+    blocks: Schema.Attribute.DynamicZone<
+      [
+        'blocks.hero',
+        'blocks.image',
+        'blocks.section-heading',
+        'blocks.grid',
+        'blocks.bento',
+        'blocks.def-list',
+        'blocks.compare',
+        'blocks.quotes',
+        'blocks.cta',
+        'blocks.note',
+        'blocks.rich-text',
+      ]
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;

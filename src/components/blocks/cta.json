@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_blocks_ctas",
+  "info": {
+    "displayName": "CTA",
+    "icon": "envelop",
+    "description": "Call-to-action: heading + email signup form (representative UI) + fine print + optional SSO link."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links."
+    },
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "placeholder": {
+      "type": "string",
+      "description": "Email input placeholder, e.g. you@yourbrand.com."
+    },
+    "buttonLabel": {
+      "type": "string"
+    },
+    "buttonHref": {
+      "type": "string",
+      "description": "Where the form submits / the button links to (e.g. /signup)."
+    },
+    "finePrint": {
+      "type": "text"
+    },
+    "ssoLabel": {
+      "type": "string",
+      "description": "Optional secondary link, e.g. \"Or continue with SSO\"."
+    }
+  }
+}

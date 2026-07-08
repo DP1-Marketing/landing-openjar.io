@@ -40,7 +40,19 @@
     },
     "blocks": {
       "type": "dynamiczone",
-      "components": ["blocks.rich-text"]
+      "components": [
+        "blocks.hero",
+        "blocks.image",
+        "blocks.section-heading",
+        "blocks.grid",
+        "blocks.bento",
+        "blocks.def-list",
+        "blocks.compare",
+        "blocks.quotes",
+        "blocks.cta",
+        "blocks.note",
+        "blocks.rich-text"
+      ]
     }
   }
 }
