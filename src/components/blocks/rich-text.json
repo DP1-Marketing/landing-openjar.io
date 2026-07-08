@@ -12,6 +12,10 @@
       "repeatable": false,
       "component": "ui.spacing"
     },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links (e.g. \"the-problem\" → link to #the-problem)."
+    },
     "heading": {
       "type": "component",
       "repeatable": false,

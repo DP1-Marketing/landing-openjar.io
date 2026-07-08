@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blocks_def_lists",
+  "info": {
+    "displayName": "Definition List",
+    "icon": "bulletList",
+    "description": "A two-column list of term + description rows, divided by hairlines."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links."
+    },
+    "rows": {
+      "type": "component",
+      "repeatable": true,
+      "component": "deflist.row"
+    }
+  }
+}

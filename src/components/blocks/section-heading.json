@@ -1,0 +1,57 @@
+{
+  "collectionName": "components_blocks_section_headings",
+  "info": {
+    "displayName": "Section Heading",
+    "icon": "layout",
+    "description": "Section heading: eyebrow + title with optional supporting body. Left/center alignment; stacked (body below) or split (title left, body right) layout."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links (e.g. \"the-problem\" → link to #the-problem)."
+    },
+    "eyebrow": {
+      "type": "string",
+      "description": "Small label above the title, e.g. \"The problem\"."
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "titleTag": {
+      "type": "enumeration",
+      "enum": ["h1", "h2", "h3", "h4", "h5", "h6"],
+      "default": "h2"
+    },
+    "titleSize": {
+      "type": "enumeration",
+      "enum": ["xxl", "xl", "l", "m", "s", "xs"],
+      "default": "xl"
+    },
+    "align": {
+      "type": "enumeration",
+      "enum": ["left", "center"],
+      "default": "left"
+    },
+    "layout": {
+      "type": "enumeration",
+      "enum": ["stacked", "split"],
+      "default": "stacked",
+      "description": "stacked: body below the title. split: title left, body right (desktop)."
+    },
+    "body": {
+      "type": "text",
+      "description": "Optional supporting text. Blank line = new paragraph; lines starting with \"- \" render as a bullet list."
+    },
+    "badge": {
+      "type": "string",
+      "description": "Optional pill shown alongside the heading, e.g. \"Coming next, early testers shape it\"."
+    }
+  }
+}

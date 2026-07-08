@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_blocks_grids",
+  "info": {
+    "displayName": "Grid",
+    "icon": "grid",
+    "description": "A responsive grid of cards, optionally numbered (e.g. how-it-works steps)."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links (e.g. \"how-it-works\" → link to #how-it-works)."
+    },
+    "numbered": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show a sequential number (1, 2, 3, …) on each card."
+    },
+    "columns": {
+      "type": "enumeration",
+      "enum": ["2", "3", "4"],
+      "default": "3"
+    },
+    "cards": {
+      "type": "component",
+      "repeatable": true,
+      "component": "grid.card"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blocks_quotes",
+  "info": {
+    "displayName": "Quotes",
+    "icon": "quote",
+    "description": "A row of numbered quote cards (testimonials)."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links."
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "quote.item"
+    }
+  }
+}

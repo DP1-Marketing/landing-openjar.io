@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_compare_panels",
+  "info": {
+    "displayName": "Compare Panel",
+    "icon": "layout",
+    "description": "One panel of a Compare block: title, optional lead-in label + tags (one per line), and list items (one per line)."
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "tagsLabel": {
+      "type": "string",
+      "description": "Optional text before the tags, e.g. \"Connects to\"."
+    },
+    "tags": {
+      "type": "text",
+      "description": "One tag per line — rendered as outline pills."
+    },
+    "items": {
+      "type": "text",
+      "description": "One item per line."
+    }
+  }
+}
