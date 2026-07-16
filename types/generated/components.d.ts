@@ -58,8 +58,13 @@ export interface BlocksCta extends Struct.ComponentSchema {
     buttonLabel: Schema.Attribute.String;
     finePrint: Schema.Attribute.Text;
     heading: Schema.Attribute.String & Schema.Attribute.Required;
+    hubspotFormId: Schema.Attribute.String;
+    hubspotPortalId: Schema.Attribute.String;
+    hubspotRegion: Schema.Attribute.String;
     placeholder: Schema.Attribute.String;
+    showSso: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     spacing: Schema.Attribute.Component<'ui.spacing', false>;
+    ssoHref: Schema.Attribute.String;
     ssoLabel: Schema.Attribute.String;
   };
 }

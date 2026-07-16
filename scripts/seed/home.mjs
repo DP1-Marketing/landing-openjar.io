@@ -386,6 +386,15 @@ export async function seedHome() {
         finePrint:
           "Free to test. No credit card. Connects to the tools you already use. Your brand, your data, your call.",
         ssoLabel: "Or continue with SSO",
+        // SSO link is hidden until a real login/SSO destination exists. Flip
+        // showSso on and set ssoHref (in Strapi admin) when it's ready.
+        ssoHref: "",
+        showSso: false,
+        // HubSpot embedded form config (frontend has the same values as a
+        // built-in fallback, so mock/no-Strapi still renders the form).
+        hubspotPortalId: "8103720",
+        hubspotFormId: "4557956a-0f67-49b6-921a-593e9be4a18d",
+        hubspotRegion: "na1",
       },
     ],
   };

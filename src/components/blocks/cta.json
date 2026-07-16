@@ -36,7 +36,28 @@
     },
     "ssoLabel": {
       "type": "string",
-      "description": "Optional secondary link, e.g. \"Or continue with SSO\"."
+      "description": "Optional secondary link text, e.g. \"Or continue with SSO\"."
+    },
+    "ssoHref": {
+      "type": "string",
+      "description": "URL the SSO link points to (absolute URLs open in a new tab). The link only shows when showSso is on AND this is set."
+    },
+    "showSso": {
+      "type": "boolean",
+      "default": false,
+      "description": "Toggle the SSO link on/off. Keep off until a real SSO/login destination exists."
+    },
+    "hubspotPortalId": {
+      "type": "string",
+      "description": "HubSpot portal ID for the embedded form. If empty, the frontend falls back to its built-in default."
+    },
+    "hubspotFormId": {
+      "type": "string",
+      "description": "HubSpot form ID. If empty, the frontend falls back to its built-in default."
+    },
+    "hubspotRegion": {
+      "type": "string",
+      "description": "HubSpot region, e.g. \"na1\". If empty, the frontend falls back to its built-in default."
     }
   }
 }
