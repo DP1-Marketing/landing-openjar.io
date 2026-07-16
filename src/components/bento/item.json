@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_bento_items",
+  "info": {
+    "displayName": "Bento Item",
+    "icon": "grid",
+    "description": "A card in a Bento block: number (auto), optional status pill, title, description, optional image. The FIRST item is rendered as the large feature (left column, spans both rows, shows its image)."
+  },
+  "options": {},
+  "attributes": {
+    "status": {
+      "type": "string",
+      "description": "Optional status pill label, e.g. \"In early access\" or \"Coming next\"."
+    },
+    "statusTone": {
+      "type": "enumeration",
+      "enum": ["brand", "outline"],
+      "default": "brand",
+      "description": "brand = solid blue pill (e.g. In early access); outline = transparent pill with brand border (e.g. Coming next)."
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.image"
+    }
+  }
+}

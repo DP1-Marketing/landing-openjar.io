@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_deflist_rows",
+  "info": {
+    "displayName": "Definition Row",
+    "icon": "bulletList",
+    "description": "A row in a Definition List: a term (left) and its description (right)."
+  },
+  "options": {},
+  "attributes": {
+    "term": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

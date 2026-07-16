@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_blocks_bentos",
+  "info": {
+    "displayName": "Bento",
+    "icon": "grid",
+    "description": "Asymmetric bento grid of numbered feature cards. The first item is the large feature (left column, spans both rows); the rest fill a 2x2 on the right."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links."
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "bento.item"
+    }
+  }
+}

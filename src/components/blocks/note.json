@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_blocks_notes",
+  "info": {
+    "displayName": "Note",
+    "icon": "shield",
+    "description": "A small muted note / fine-print line with an optional icon below it (e.g. a reassurance line)."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links."
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    },
+    "icon": {
+      "type": "string",
+      "description": "Optional lucide icon name (kebab-case), e.g. shield-check. Shown below the text."
+    },
+    "align": {
+      "type": "enumeration",
+      "enum": ["left", "center"],
+      "default": "center"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_blocks_rich_texts",
+  "info": {
+    "displayName": "Rich Text",
+    "icon": "align-left",
+    "description": "A basic content section (heading + rich text). Seed block to validate the page pipeline."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links (e.g. \"the-problem\" → link to #the-problem)."
+    },
+    "heading": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.heading"
+    },
+    "content": {
+      "type": "richtext"
+    }
+  }
+}

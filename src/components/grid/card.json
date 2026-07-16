@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_grid_cards",
+  "info": {
+    "displayName": "Grid Card",
+    "icon": "grid",
+    "description": "A card inside a Grid block: optional image, title, description, optional badge."
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.image"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "badge": {
+      "type": "string",
+      "description": "Optional pill next to the number, e.g. \"Coming next, early testers shape it\"."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "collectionName": "components_blocks_heroes",
+  "info": {
+    "displayName": "Hero",
+    "icon": "star",
+    "description": "Hero section: badge, title, description, CTA buttons, fine print."
+  },
+  "options": {},
+  "attributes": {
+    "spacing": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.spacing"
+    },
+    "anchorId": {
+      "type": "string",
+      "description": "Optional anchor id for in-page links (e.g. \"the-problem\" → link to #the-problem)."
+    },
+    "badge": {
+      "type": "string"
+    },
+    "badgeVersion": {
+      "type": "string",
+      "description": "Small superscript version shown after the badge text, e.g. 1.0."
+    },
+    "badgeIcon": {
+      "type": "string",
+      "description": "Lucide icon name (kebab-case), e.g. sparkle."
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "titleTag": {
+      "type": "enumeration",
+      "enum": ["h1", "h2", "h3", "h4", "h5", "h6"],
+      "default": "h1"
+    },
+    "titleSize": {
+      "type": "enumeration",
+      "enum": ["xxl", "xl", "l", "m", "s", "xs"],
+      "default": "xxl"
+    },
+    "description": {
+      "type": "text"
+    },
+    "descriptionSize": {
+      "type": "enumeration",
+      "enum": ["xxl", "xl", "l", "m", "s", "xs"],
+      "default": "l"
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "ui.button"
+    },
+    "finePrint": {
+      "type": "text"
+    }
+  }
+}
