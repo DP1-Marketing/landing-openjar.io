@@ -38,13 +38,6 @@ export const HOME = {
           iconName: "arrow-right",
           iconPosition: "right",
         },
-        {
-          label: "See how it works",
-          href: "#how-it-works",
-          variant: "ghost",
-          size: "default",
-          iconPosition: "right",
-        },
       ],
     },
   ],
@@ -54,8 +47,15 @@ export async function seedHome() {
   // Upload (or reuse) the images, then reference them by id.
   const previewId = await uploadMedia("home-hero-preview.png");
   const boardId = await uploadMedia("home-problem-board.png");
-  const stepId = await uploadMedia("home-step-illustration.png");
-  const featureId = await uploadMedia("home-engine-feature.png");
+  const featureId = await uploadMedia("home-bento-feature.png");
+  // One distinct image per "how it works" grid card (1..6).
+  const stepIds = [];
+  for (let i = 1; i <= 6; i++) {
+    stepIds.push(await uploadMedia(`home-step-${i}.png`));
+  }
+  // Icon-row image per compare panel.
+  const compare1Id = await uploadMedia("home-compare-1.png");
+  const compare2Id = await uploadMedia("home-compare-2.png");
 
   // Spacing (rem; desktop = the exact px requested, tablet/mobile scaled down).
   const data = {
@@ -132,40 +132,40 @@ export async function seedHome() {
         columns: "3",
         cards: [
           {
-            image: { media: stepId, alt: "" },
+            image: { media: stepIds[0], alt: "" },
             title: "Say it",
             description:
               'Type it the way you\'d say it to a teammate: "I need three LinkedIn posts about our new feature." No forms. No fields.',
           },
           {
-            image: { media: stepId, alt: "" },
+            image: { media: stepIds[1], alt: "" },
             title: "It briefs",
             description:
               "Open Jar asks sharp questions back, then turns your rough ask into a tight, brand-aware brief you can see and edit.",
           },
           {
-            image: { media: stepId, alt: "" },
+            image: { media: stepIds[2], alt: "" },
             title: "It creates",
             description:
               "Previews first, then finished assets that look like you made them.",
           },
           {
-            image: { media: stepId, alt: "" },
+            image: { media: stepIds[3], alt: "" },
             title: "Your team's in it",
-            badge: "Coming next, early testers shape it",
+            badge: "Coming next",
             description:
               "Assign any brief, or any step of it: check the copy, update the creative, approve and schedule. Handoffs live on the brief, not in Slack.",
           },
           {
-            image: { media: stepId, alt: "" },
+            image: { media: stepIds[4], alt: "" },
             title: "It ships",
             description:
               "Approved work lands on the calendar and goes out on schedule.",
           },
           {
-            image: { media: stepId, alt: "" },
+            image: { media: stepIds[5], alt: "" },
             title: "Then it learns",
-            badge: "Coming next, early testers shape it",
+            badge: "Coming next",
             description:
               "Open Jar reads what performed, what is trending, and what competitors did. The next brief starts smarter than the last.",
           },
@@ -319,14 +319,13 @@ export async function seedHome() {
         panels: [
           {
             title: "6 tools, 6 prices, manual everything",
-            tags: "AI draft chat\nScheduler\nCalendar\nBrand PDF\nScattered docs",
+            image: { media: compare1Id, alt: "AI draft chat, scheduler, calendar, brand PDF, scattered docs" },
             items:
               "Rebrief in every tool\nLearning lives in screenshots\nBrand drifts between hands",
           },
           {
             title: "1 place, 1 price, brand and learning",
-            tagsLabel: "Connects to",
-            tags: "Socials\nGoogle Ads\nSemrush\nGA",
+            image: { media: compare2Id, alt: "Integrations, socials, Google Ads, Semrush, GA" },
             items:
               "Open Brand profile, loaded into every brief\nBrief to draft to approve to ship, one thread\nSignals fold into the next brief",
           },
@@ -380,11 +379,15 @@ export async function seedHome() {
         },
         anchorId: "early-access",
         heading: "Be first in Open Jar.",
+        // Manual line break after "tools" to match the Figma layout (714:266).
+        subhead:
+          "Free to test. No credit card. Connects to the tools\nyou already use. Your brand, your data, your call.",
         placeholder: "you@yourbrand.com",
         buttonLabel: "Get early access",
         buttonHref: "/signup",
-        finePrint:
-          "Free to test. No credit card. Connects to the tools you already use. Your brand, your data, your call.",
+        // The legal consent line below the form is rendered by the HubSpot embed
+        // itself (its consent field) — don't duplicate it here.
+        finePrint: "",
         ssoLabel: "Or continue with SSO",
         // SSO link is hidden until a real login/SSO destination exists. Flip
         // showSso on and set ssoHref (in Strapi admin) when it's ready.

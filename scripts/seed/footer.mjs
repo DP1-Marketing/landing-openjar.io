@@ -3,10 +3,9 @@ import { upsertSingle } from "./lib.mjs";
 export const FOOTER = {
   tagline: "Open Jar, a Design Pickle product",
   links: [
-    { label: "Privacy", href: "/privacy" },
-    { label: "Terms", href: "/terms" },
-    { label: "Contact", href: "/contact" },
-    { label: "Questions? Talk to us", href: "/contact" },
+    { label: "Privacy", href: "https://designpickle.com/privacy-policy", external: true },
+    { label: "Terms", href: "https://designpickle.com/terms-of-service", external: true },
+    { label: "Talk to us", href: "https://designpickle.com/design-pickle-consultation", external: true },
   ],
 };
 

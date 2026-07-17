@@ -66,6 +66,7 @@ export interface BlocksCta extends Struct.ComponentSchema {
     spacing: Schema.Attribute.Component<'ui.spacing', false>;
     ssoHref: Schema.Attribute.String;
     ssoLabel: Schema.Attribute.String;
+    subhead: Schema.Attribute.Text;
   };
 }
 
@@ -224,14 +225,13 @@ export interface BlocksSectionHeading extends Struct.ComponentSchema {
 export interface ComparePanel extends Struct.ComponentSchema {
   collectionName: 'components_compare_panels';
   info: {
-    description: 'One panel of a Compare block: title, optional lead-in label + tags (one per line), and list items (one per line).';
+    description: 'One panel of a Compare block: uppercase caption title, an image (icon row), and list items (one per line).';
     displayName: 'Compare Panel';
     icon: 'layout';
   };
   attributes: {
+    image: Schema.Attribute.Component<'ui.image', false>;
     items: Schema.Attribute.Text;
-    tags: Schema.Attribute.Text;
-    tagsLabel: Schema.Attribute.String;
     title: Schema.Attribute.String & Schema.Attribute.Required;
   };
 }

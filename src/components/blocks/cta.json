@@ -20,6 +20,10 @@
       "type": "string",
       "required": true
     },
+    "subhead": {
+      "type": "text",
+      "description": "Supporting line shown under the heading, above the form."
+    },
     "placeholder": {
       "type": "string",
       "description": "Email input placeholder, e.g. you@yourbrand.com."

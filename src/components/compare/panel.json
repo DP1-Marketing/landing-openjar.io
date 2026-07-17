@@ -3,7 +3,7 @@
   "info": {
     "displayName": "Compare Panel",
     "icon": "layout",
-    "description": "One panel of a Compare block: title, optional lead-in label + tags (one per line), and list items (one per line)."
+    "description": "One panel of a Compare block: uppercase caption title, an image (icon row), and list items (one per line)."
   },
   "options": {},
   "attributes": {
@@ -11,13 +11,10 @@
       "type": "string",
       "required": true
     },
-    "tagsLabel": {
-      "type": "string",
-      "description": "Optional text before the tags, e.g. \"Connects to\"."
-    },
-    "tags": {
-      "type": "text",
-      "description": "One tag per line — rendered as outline pills."
+    "image": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ui.image"
     },
     "items": {
       "type": "text",
