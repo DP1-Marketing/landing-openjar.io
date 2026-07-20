@@ -221,13 +221,6 @@ export async function seedHome() {
               "Open Brand holds your colors, voice, pillars, and rules in one living profile — enforced at creation, not just stored. It's why the brief gets you and the work looks like you.",
           },
           {
-            status: "Coming next",
-            statusTone: "outline",
-            title: "It watches the scoreboard so you don't have to.",
-            description:
-              "One dashboard: what's performing, what's trending, and what competitors are doing — pulled live from your socials, Google Ads, and Semrush — folded straight into your next brief. The loop closes itself.",
-          },
-          {
             status: "In early access",
             statusTone: "brand",
             title: "Work that looks like you made it.",
@@ -240,6 +233,14 @@ export async function seedHome() {
             title: "References that become direction.",
             description:
               "Drop in a reference and Open Jar folds the look, feel, and intent straight into the brief.",
+          },
+          {
+            // Last cell (col 3, row 2, number 05) — the only "Coming next" item.
+            status: "Coming next",
+            statusTone: "outline",
+            title: "It watches the scoreboard so you don't have to.",
+            description:
+              "One dashboard: what's performing, what's trending, and what competitors are doing — pulled live from your socials, Google Ads, and Semrush — folded straight into your next brief. The loop closes itself.",
           },
         ],
       },
